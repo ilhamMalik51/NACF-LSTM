@@ -4,16 +4,12 @@ Author:  Nasibullah (nasibullah104@gmail.com)
           
 '''
 
-import sys
 import os
 import re
 import random
 import unicodedata
 import numpy as np
 import torch
-sys.path.append('pycocoevalcap/')
-sys.path.append('pycocoevalcap/bleu')
-sys.path.append('pycocoevalcap/cider')
 from pycocoevalcap.bleu.bleu import Bleu
 from pycocoevalcap.rouge.rouge import Rouge
 from pycocoevalcap.cider.cider import Cider

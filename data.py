@@ -11,7 +11,6 @@ import random
 import json
 import h5py
 import itertools
-from PIL import Image
 import numpy as np
 import torch
 import torchvision.datasets as dset
